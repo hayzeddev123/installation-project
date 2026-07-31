@@ -53,4 +53,8 @@ I successfully installed Chocolatey and Git on my computer. I also verified that
 
 ## Screenshots
 
-See [SCREENSHOTS.md](SCREENSHOTS.md) for the installation screenshots (embedded images from the original report).
+The following files contain the screenshots from the installation process (images are embedded):
+
+- [Screenshot 1](screenshot1.md)
+- [Screenshot 2](screenshot2.md)
+- [Screenshot 3](screenshot3.md)
