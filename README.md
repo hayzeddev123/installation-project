@@ -1,39 +1,56 @@
-# Report on Development Tools Installed and Configured
+# System Installation Project
 
-## Introduction
+## Installation Report for Development Tools
 
-This report summarises the development tools that were installed and configured to prepare my Windows computer for DevOps and software development. These tools provide package management, source code management, a code editor, and secure remote access.
+This project documents the installation and verification of essential development tools on a Windows system for software development and DevOps preparation.
 
-## 1. Chocolatey
+### 1. Chocolatey Installation
 
-**Purpose:**  
-Chocolatey is a package manager for Windows that allows software to be installed, updated, and managed from the command line.
+**Installation Steps**
 
-**What I Did:**
-- Installed Chocolatey using Windows PowerShell with administrator privileges.
-- Verified that the installation was successful.
+1. I opened the Windows Search bar and searched for PowerShell.
+2. I right-clicked Windows PowerShell and selected **Run as Administrator**.
+3. I copied and pasted the official Chocolatey installation command into PowerShell.
+4. I pressed Enter and waited for the installation to complete.
+5. I closed and reopened PowerShell.
+6. I typed `choco --version` and pressed Enter to verify that Chocolatey was installed successfully.
 
-## 2. Git
+### 2. Git Installation
 
-**What I Did:**
-- Downloaded the Git installer from the official Git website using Google Chrome.
-- Installed Git by following the installation wizard.
-- Verified that Git was installed successfully by checking its version.
+**Installation Steps**
 
-## 3. OpenSSH
+1. I opened Google Chrome.
+2. I visited the official Git website.
+3. I downloaded the latest version of Git for Windows.
+4. I opened the downloaded installer.
+5. I clicked Next through the installation wizard, leaving the default settings unchanged.
+6. I clicked Install and waited for the installation to finish.
+7. I clicked Finish.
+8. I opened Command Prompt.
+9. I typed `git --version` and pressed Enter to verify that Git was installed successfully.
 
-**Purpose:**  
-OpenSSH is a collection of tools that enables secure communication with remote computers and servers using the SSH protocol.
+### 3. OpenSSH Verification
 
-**Configuration:**
-- OpenSSH was already installed on my laptop as part of Windows.
-- I verified that it was available and ready for use.
+**Verification Steps**
 
-## 4. Visual Studio Code (VS Code)
+1. I opened PowerShell.
+2. I typed `ssh -V` and pressed Enter.
+3. The OpenSSH version was displayed, confirming that OpenSSH was already installed and ready for use.
 
-**Configuration:**
-- VS Code was already installed on my laptop.
+### 4. Visual Studio Code Verification
+
+**Verification Steps**
+
+1. I opened the Windows Search bar.
+2. I searched for Visual Studio Code.
+3. I opened the application to confirm that it was installed.
+4. I also opened Command Prompt and typed `code --version`.
+5. The version number was displayed, confirming that Visual Studio Code was installed correctly.
 
 ## Conclusion
 
-My development environment is now prepared for learning DevOps. Chocolatey was installed to simplify software management, Git was installed for version control, and both OpenSSH and Visual Studio Code were confirmed to be available on the system. These tools provide a solid foundation for software development, automation, and future DevOps activities.
+I successfully installed Chocolatey and Git on my computer. I also verified that OpenSSH and Visual Studio Code were already installed and functioning correctly. These tools have prepared my system for software development and DevOps activities.
+
+## Screenshots
+
+See [SCREENSHOTS.md](SCREENSHOTS.md) for the installation screenshots (embedded images from the original report).
